@@ -1,0 +1,154 @@
+{
+  "_comentario": "Tudo o que muda de um setor para outro fica aqui. build_data.py lê este arquivo, monta os nomes dos CSVs a partir de slug/rotulo_arquivo e repassa o bloco inteiro para data.json (meta.config), de onde index.html/js/main.js tiram rótulos e textos.",
+  "setor": {
+    "nome": "Setor de Móveis",
+    "titulo": "Painel do Setor de Móveis",
+    "nome_curto": "móveis",
+    "slug": "moveis",
+    "rotulo_arquivo": "Moveis",
+    "seletor": "lista",
+    "periodo_slider_padrao": {
+      "inicio": 2016,
+      "fim": 2026
+    },
+    "ano_base_precos": 2024,
+    "descricao_meta": "Painel da indústria de móveis (fabricação, CNAE 31): produção, emprego, comércio exterior, mercado doméstico, crédito e cadeia produtiva."
+  },
+  "_aviso_preliminar": "Faixa no topo de todas as abas. Apague o campo aviso_preliminar quando o painel deixar de ser preliminar.",
+  "aviso_preliminar": "Os dados e a cesta de produtos ainda estão em validação e podem mudar.",
+  "_divisoes": "Dados do IBGE que só existem por divisão CNAE (PIA do grupo, PIM-PF, IPP). Móveis são uma divisão própria (31), com um só grupo (31.0): os dados da divisão são exatamente os do setor.",
+  "divisoes": {
+    "31": {
+      "codigo": "31",
+      "cnae": "31",
+      "rotulo": "Móveis",
+      "descricao": "Fabricação de móveis",
+      "financeiro_arquivo": "Dados_Financeiros_Moveis_31.csv",
+      "producao_arquivo": "Producao_Fisica_Mensal_Moveis_31.csv",
+      "producao_titulo": "Produção da indústria de móveis",
+      "producao_descricao": "Índice de produção física da divisão 31 do IBGE (PIM-PF, \"3.31 Fabricação de móveis\"). O IBGE não abre a PIM-PF por classe CNAE: o índice é o mesmo para móveis de madeira, de metal, de outros materiais e colchões.",
+      "ipp_coluna": "ipp_setor_indice_31",
+      "ipp_rotulo": "IPP da indústria de móveis",
+      "divisao_energia": 31
+    }
+  },
+  "cnaes": [
+    {
+      "codigo": "3101",
+      "cnae": "31.01-2",
+      "rotulo": "Móveis de madeira",
+      "rotulo_exec": "Móveis de madeira",
+      "descricao": "Fabricação de móveis com predominância de madeira",
+      "divisao": "31",
+      "comex_residual": false,
+      "nota_comex": "",
+      "cesta_ncm": "14 NCMs do algoritmo por produto da FIESP (setor Móveis) e suas sucessoras: assentos com armação de madeira (9401.61, 9401.69, sofás-cama e giratórios de madeira), móveis de madeira para escritório, cozinha, quarto e outros usos (9403.30 a 9403.60) e partes de madeira.",
+      "sem_comex": false
+    },
+    {
+      "codigo": "3102",
+      "cnae": "31.02-1",
+      "rotulo": "Móveis de metal",
+      "rotulo_exec": "Móveis de metal",
+      "descricao": "Fabricação de móveis com predominância de metal",
+      "divisao": "31",
+      "comex_residual": false,
+      "nota_comex": "",
+      "cesta_ncm": "16 NCMs do algoritmo por produto da FIESP (setor Móveis) e suas sucessoras: assentos giratórios e com armação de metal (9401.39, 9401.71, 9401.79), móveis de metal (9403.10 e 9403.20), móveis médicos e odontológicos e cadeiras de salão (9402) e partes de outras matérias para móveis (9403.99) e para assentos (9401.99, que inclui peças de bancos de veículos).",
+      "sem_comex": false,
+      "nota_comex_municipio": "O comércio exterior por município (Comex Stat, por grupo de produto SH4) não separa o material do móvel: os valores da posição 9403 aparecem em Móveis de madeira e no Total."
+    },
+    {
+      "codigo": "3103",
+      "cnae": "31.03-9",
+      "rotulo": "Móveis de outros materiais",
+      "rotulo_exec": "Móveis de outros materiais",
+      "descricao": "Fabricação de móveis de outros materiais, exceto madeira e metal",
+      "divisao": "31",
+      "comex_residual": false,
+      "nota_comex": "",
+      "cesta_ncm": "14 NCMs do algoritmo por produto da FIESP (setor Móveis) e suas sucessoras: móveis de plástico (9403.70), de bambu, vime e semelhantes (9403.8, 9401.5) e outros assentos (9401.80).",
+      "sem_comex": false,
+      "nota_comex_municipio": "O comércio exterior por município (Comex Stat, por grupo de produto SH4) não separa o material do móvel: os valores da posição 9403 aparecem em Móveis de madeira e no Total."
+    },
+    {
+      "codigo": "3104",
+      "cnae": "31.04-7",
+      "rotulo": "Colchões",
+      "rotulo_exec": "Colchões",
+      "descricao": "Fabricação de colchões",
+      "divisao": "31",
+      "comex_residual": false,
+      "nota_comex": "",
+      "cesta_ncm": "3 NCMs do algoritmo por produto da FIESP (setor Móveis): suportes para camas (9404.10) e colchões (9404.21 e 9404.29). Travesseiros, edredons e sacos de dormir são do setor têxtil.",
+      "sem_comex": false,
+      "nota_comex_municipio": "O comércio exterior por município (Comex Stat, por grupo de produto SH4) não separa os colchões dos travesseiros e edredons."
+    }
+  ],
+  "_agregados": "Recortes extras = soma dos CNAEs listados em componentes. build_data.py soma os dados de origem (RAIS, CAGED, Comex, Comtrade, BNDES, PIA 2024); as cestas de NCM dos componentes não podem se sobrepor, para não haver dupla contagem.",
+  "agregados": [
+    {
+      "codigo": "total",
+      "componentes": [
+        "3101",
+        "3102",
+        "3103",
+        "3104"
+      ],
+      "cnae": "31",
+      "rotulo": "Móveis - Total",
+      "rotulo_exec": "Móveis - Total",
+      "rotulo_curto_codigo": "31",
+      "divisao": "31",
+      "descricao": "Divisão 31 da CNAE: fabricação de móveis (soma das 4 classes). Não inclui o comércio de móveis.",
+      "cesta_ncm": "soma das cestas das classes (47 NCMs do algoritmo por produto da FIESP e suas sucessoras, sem dupla contagem: cada NCM está em uma só classe). Inclui todas as partes de assentos (9401.90 e 9401.99): a NCM não separa as de móveis das de bancos de veículos. Inclui também os móveis médicos e as cadeiras de salão (9402), em Móveis de metal. Ficam fora, como produto relacionado, os assentos prontos para veículos e aeronaves.",
+      "comex_residual": false,
+      "nota_comex": "",
+      "sem_comex": false
+    }
+  ],
+  "blocos_opcionais": {
+    "decom": null
+  },
+  "cestas_externas": {
+    "assentos_veiculos": "Assentos para veículos e aeronaves",
+    "paineis": "Painéis de madeira (MDP e MDF)",
+    "maquinas": "Máquinas para trabalhar madeira"
+  },
+  "comex_municipio_sh4": [
+    "9403"
+  ],
+  "comex_municipio_nota": "Só a posição 9403 do Sistema Harmonizado (móveis de madeira, metal, plástico e suas partes), cerca de 75% da exportação do setor. Assentos (9401) e colchões (9404) ficam fora porque, por município, o dado não os separa dos bancos de veículos e dos travesseiros. Os móveis médicos (9402) também não entram nesta visão.",
+  "nota_mercado": {
+    "total": "Atenção: as partes de assentos (9401.99) incluem peças de bancos de veículos, que a NCM não separa. Elas entram na importação e na exportação, mas a produção delas (CNAE 29.49) não entra aqui: a participação dos importados e o coeficiente de exportação ficam acima do que seriam só com móveis.",
+    "3102": "Atenção: as partes de assentos (9401.99) incluem peças de bancos de veículos, que a NCM não separa. Elas entram na importação e na exportação, mas a produção delas (CNAE 29.49) não entra aqui: a participação dos importados e o coeficiente de exportação ficam acima do que seriam só com móveis."
+  },
+  "nota_cesta_comex": "O comércio exterior usa o algoritmo por produto da FIESP (setor Móveis). Os móveis médicos e odontológicos (9402) entram em Móveis de metal, e a produção deles também entra no mercado doméstico, mas não nos dados de emprego, receita e crédito: a fabricação é de outra classe (CNAE 32.50). As partes de assentos que não são de madeira (9401.99), contadas em Móveis de metal, incluem peças de bancos de veículos, que a NCM não separa; a produção dessas peças não está na conta, o que puxa para cima a participação dos importados. Cada NCM fica numa só classe CNAE, sem dupla contagem.",
+  "rotulos_hs": {
+    "940210": "Cadeiras de dentista e de salão, e suas partes",
+    "940290": "Móveis médicos e hospitalares (camas, mesas cirúrgicas)",
+    "940190": "Partes de assentos (código até 2021; inclui bancos de veículos)",
+    "940199": "Partes de assentos, exceto de madeira (inclui bancos de veículos)",
+    "940130": "Assentos giratórios (código até 2021)",
+    "940131": "Assentos giratórios de madeira",
+    "940139": "Assentos giratórios, exceto de madeira",
+    "940140": "Sofás-cama (código até 2021)",
+    "940141": "Sofás-cama de madeira",
+    "940149": "Sofás-cama de outros materiais",
+    "940161": "Assentos estofados com armação de madeira",
+    "940169": "Outros assentos com armação de madeira",
+    "940171": "Assentos estofados com armação de metal",
+    "940179": "Outros assentos com armação de metal",
+    "940151": "Assentos de bambu ou ratã (código antigo)",
+    "940152": "Assentos de bambu",
+    "940153": "Assentos de ratã",
+    "940159": "Assentos de vime e semelhantes",
+    "940350": "Móveis de madeira para quartos",
+    "940360": "Outros móveis de madeira (salas, comércio etc.)",
+    "940381": "Móveis de bambu ou ratã (código antigo)",
+    "940382": "Móveis de bambu",
+    "940383": "Móveis de ratã",
+    "940389": "Móveis de vime e outros materiais",
+    "940390": "Partes de móveis (código até 2021)"
+  }
+}

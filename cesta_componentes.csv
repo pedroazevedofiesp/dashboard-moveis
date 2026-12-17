@@ -1,0 +1,134 @@
+tipo;codigo;componente;descricao_componente;cnae
+NCM;94013010;2105;Assentos e cadeiras de madeira para escritório;3101
+NCM;94013100;2105;Assentos e cadeiras de madeira para escritório;3101
+NCM;94013090;2106;Assentos e cadeiras de metal para escritório;3102
+NCM;94013900;2106;Assentos e cadeiras de metal para escritório;3102
+NCM;94017100;2106;Assentos e cadeiras de metal para escritório;3102
+NCM;94014010;2107;Bancos, assentos e cadeiras de madeira, exceto para escritório;3101
+NCM;94014100;2107;Bancos, assentos e cadeiras de madeira, exceto para escritório;3101
+NCM;94016100;2107;Bancos, assentos e cadeiras de madeira, exceto para escritório;3101
+NCM;94016900;2107;Bancos, assentos e cadeiras de madeira, exceto para escritório;3101
+NCM;94014090;2108;Bancos e cadeiras de vime, bambu e materiais semelhantes;3103
+NCM;94014900;2108;Bancos e cadeiras de vime, bambu e materiais semelhantes;3103
+NCM;94015000;2108;Bancos e cadeiras de vime, bambu e materiais semelhantes;3103
+NCM;94015100;2108;Bancos e cadeiras de vime, bambu e materiais semelhantes;3103
+NCM;94015200;2108;Bancos e cadeiras de vime, bambu e materiais semelhantes;3103
+NCM;94015300;2108;Bancos e cadeiras de vime, bambu e materiais semelhantes;3103
+NCM;94015900;2108;Bancos e cadeiras de vime, bambu e materiais semelhantes;3103
+NCM;94017900;2109;Bancos, assentos e cadeiras de metal, exceto para escritório;3102
+NCM;94018000;2110;Bancos, assentos e cadeiras de outros materiais;3103
+NCM;94019010;2111;Partes e peças para assentos e cadeiras de madeira, exceto para veículos;3101
+NCM;94019100;2111;Partes e peças para assentos e cadeiras de madeira, exceto para veículos;3101
+NCM;94019090;2112;Partes e peças para móveis, exceto de madeira;3102
+NCM;94019900;2112;Partes e peças para móveis, exceto de madeira;3102
+NCM;94039090;2112;Partes e peças para móveis, exceto de madeira;3102
+NCM;94039900;2112;Partes e peças para móveis, exceto de madeira;3102
+NCM;94021000;2113;Mobiliário para medicina, odontologia ou veterinária e cadeiras de salão, inclusive partes;3102
+NCM;94029010;2113;Mobiliário para medicina, odontologia ou veterinária e cadeiras de salão, inclusive partes;3102
+NCM;94029020;2113;Mobiliário para medicina, odontologia ou veterinária e cadeiras de salão, inclusive partes;3102
+NCM;94029090;2113;Mobiliário para medicina, odontologia ou veterinária e cadeiras de salão, inclusive partes;3102
+NCM;94031000;2114;Mesas e móveis diversos de metal para escritório;3102
+NCM;94032000;2115;Outros móveis de metal;3102
+NCM;94032010;2115;Outros móveis de metal;3102
+NCM;94032090;2115;Outros móveis de metal;3102
+NCM;94033000;2116;Mesas e móveis de madeira para escritório e uso comercial;3101
+NCM;94034000;2117;Móveis de madeira para cozinhas;3101
+NCM;94035000;2118;Móveis de madeira para quartos, salas e outros usos;3101
+NCM;94036000;2118;Móveis de madeira para quartos, salas e outros usos;3101
+NCM;94037000;2119;Mesas e móveis de plástico;3103
+NCM;94038000;2120;Móveis de bambu, rotim ou materiais semelhantes;3103
+NCM;94038100;2120;Móveis de bambu, rotim ou materiais semelhantes;3103
+NCM;94038200;2120;Móveis de bambu, rotim ou materiais semelhantes;3103
+NCM;94038300;2120;Móveis de bambu, rotim ou materiais semelhantes;3103
+NCM;94038900;2120;Móveis de bambu, rotim ou materiais semelhantes;3103
+NCM;94039010;2121;Componentes, partes e peças de madeira para móveis;3101
+NCM;94039100;2121;Componentes, partes e peças de madeira para móveis;3101
+NCM;94041000;2122;Suportes para camas (somiês);3104
+NCM;94042100;2123;Colchões de borracha, plástico alveolar ou espuma;3104
+NCM;94042900;2124;Colchões de molas, algodão, crina ou penas;3104
+PRODLIST;3101.2070;2105;Assentos e cadeiras de madeira para escritório;3101
+PRODLIST;3102.2040;2106;Assentos e cadeiras de metal para escritório;3102
+PRODLIST;3101.2080;2107;Bancos, assentos e cadeiras de madeira, exceto para escritório;3101
+PRODLIST;3101.2100;2107;Bancos, assentos e cadeiras de madeira, exceto para escritório;3101
+PRODLIST;3103.2070;2108;Bancos e cadeiras de vime, bambu e materiais semelhantes;3103
+PRODLIST;3102.2050;2109;Bancos, assentos e cadeiras de metal, exceto para escritório;3102
+PRODLIST;3102.2070;2109;Bancos, assentos e cadeiras de metal, exceto para escritório;3102
+PRODLIST;3103.2020;2110;Bancos, assentos e cadeiras de outros materiais;3103
+PRODLIST;3103.2025;2110;Bancos, assentos e cadeiras de outros materiais;3103
+PRODLIST;3103.2030;2110;Bancos, assentos e cadeiras de outros materiais;3103
+PRODLIST;3103.2040;2110;Bancos, assentos e cadeiras de outros materiais;3103
+PRODLIST;3103.2050;2110;Bancos, assentos e cadeiras de outros materiais;3103
+PRODLIST;3103.2060;2110;Bancos, assentos e cadeiras de outros materiais;3103
+PRODLIST;3101.2300;2111;Partes e peças para assentos e cadeiras de madeira, exceto para veículos;3101
+PRODLIST;3102.2210;2112;Partes e peças para móveis, exceto de madeira;3102
+PRODLIST;3102.2220;2112;Partes e peças para móveis, exceto de madeira;3102
+PRODLIST;3103.2120;2112;Partes e peças para móveis, exceto de madeira;3103
+PRODLIST;3103.2130;2112;Partes e peças para móveis, exceto de madeira;3103
+PRODLIST;3103.2140;2112;Partes e peças para móveis, exceto de madeira;3103
+PRODLIST;3102.2090;2113;Mobiliário para medicina, odontologia ou veterinária e cadeiras de salão, inclusive partes;3102
+PRODLIST;3102.2200;2113;Mobiliário para medicina, odontologia ou veterinária e cadeiras de salão, inclusive partes;3102
+PRODLIST;3250.2240;2113;Mobiliário para medicina, odontologia ou veterinária e cadeiras de salão, inclusive partes;3102
+PRODLIST;3102.2010;2114;Mesas e móveis diversos de metal para escritório;3102
+PRODLIST;3102.2030;2114;Mesas e móveis diversos de metal para escritório;3102
+PRODLIST;3102.2120;2114;Mesas e móveis diversos de metal para escritório;3102
+PRODLIST;3102.2140;2114;Mesas e móveis diversos de metal para escritório;3102
+PRODLIST;3102.2170;2114;Mesas e móveis diversos de metal para escritório;3102
+PRODLIST;3102.2175;2114;Mesas e móveis diversos de metal para escritório;3102
+PRODLIST;3102.2180;2114;Mesas e móveis diversos de metal para escritório;3102
+PRODLIST;3102.2020;2115;Outros móveis de metal;3102
+PRODLIST;3102.2060;2115;Outros móveis de metal;3102
+PRODLIST;3102.2065;2115;Outros móveis de metal;3102
+PRODLIST;3102.2080;2115;Outros móveis de metal;3102
+PRODLIST;3102.2100;2115;Outros móveis de metal;3102
+PRODLIST;3102.2110;2115;Outros móveis de metal;3102
+PRODLIST;3102.2130;2115;Outros móveis de metal;3102
+PRODLIST;3102.2150;2115;Outros móveis de metal;3102
+PRODLIST;3102.2160;2115;Outros móveis de metal;3102
+PRODLIST;3102.2190;2115;Outros móveis de metal;3102
+PRODLIST;3102.2230;2115;Outros móveis de metal;3102
+PRODLIST;3102.2240;2115;Outros móveis de metal;3102
+PRODLIST;3101.2020;2116;Mesas e móveis de madeira para escritório e uso comercial;3101
+PRODLIST;3101.2060;2116;Mesas e móveis de madeira para escritório e uso comercial;3101
+PRODLIST;3101.2170;2116;Mesas e móveis de madeira para escritório e uso comercial;3101
+PRODLIST;3101.2200;2116;Mesas e móveis de madeira para escritório e uso comercial;3101
+PRODLIST;3101.2250;2116;Mesas e móveis de madeira para escritório e uso comercial;3101
+PRODLIST;3101.2255;2116;Mesas e móveis de madeira para escritório e uso comercial;3101
+PRODLIST;3101.2260;2116;Mesas e móveis de madeira para escritório e uso comercial;3101
+PRODLIST;3101.2010;2117;Móveis de madeira para cozinhas;3101
+PRODLIST;3101.2030;2117;Móveis de madeira para cozinhas;3101
+PRODLIST;3101.2240;2117;Móveis de madeira para cozinhas;3101
+PRODLIST;3101.2245;2117;Móveis de madeira para cozinhas;3101
+PRODLIST;3101.2025;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2040;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2050;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2090;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2110;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2120;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2130;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2140;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2160;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2180;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2190;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2208;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2210;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2220;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2230;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2270;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2280;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2285;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2310;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3101.2320;2118;Móveis de madeira para quartos, salas e outros usos;3101
+PRODLIST;3103.2010;2119;Mesas e móveis de plástico;3103
+PRODLIST;3103.2080;2119;Mesas e móveis de plástico;3103
+PRODLIST;3103.2100;2119;Mesas e móveis de plástico;3103
+PRODLIST;3103.2115;2119;Mesas e móveis de plástico;3103
+PRODLIST;3103.2090;2120;Móveis de bambu, rotim ou materiais semelhantes;3103
+PRODLIST;3103.2110;2120;Móveis de bambu, rotim ou materiais semelhantes;3103
+PRODLIST;3103.2150;2120;Móveis de bambu, rotim ou materiais semelhantes;3103
+PRODLIST;3101.2150;2121;Componentes, partes e peças de madeira para móveis;3101
+PRODLIST;3101.2155;2121;Componentes, partes e peças de madeira para móveis;3101
+PRODLIST;3101.2290;2121;Componentes, partes e peças de madeira para móveis;3101
+PRODLIST;3104.2040;2122;Suportes para camas (somiês);3104
+PRODLIST;3104.2010;2123;Colchões de borracha, plástico alveolar ou espuma;3104
+PRODLIST;3104.2020;2124;Colchões de molas, algodão, crina ou penas;3104
+PRODLIST;3104.2030;2124;Colchões de molas, algodão, crina ou penas;3104

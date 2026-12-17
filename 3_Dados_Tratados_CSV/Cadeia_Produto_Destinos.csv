@@ -1,0 +1,186 @@
+﻿Ano;Tipo;Codigo;Nome;Valor;Pct_Importado_2015
+2010;atividade;2992;Peças para veículos;635,0;0,22675736961451248
+2010;atividade;3180;Móveis e indústrias diversas;2363,0;0,5125827814569537
+2010;atividade;4180;Construção;1,0;0,0
+2010;atividade;4500;Comércio de veículos;12,0;0,5280898876404494
+2010;atividade;4680;Comércio atacadista e varejista;78,0;0,5280898876404494
+2010;atividade;5280;Armazenagem e correio;36,0;0,5161290322580645
+2010;atividade;8400;Administração pública;145,0;0,12048192771084337
+2010;atividade;8591;Educação pública;89,0;0,42857142857142855
+2010;atividade;8691;Saúde pública;45,0;0,5
+2010;atividade;8692;Saúde privada;24,0;0,3125
+2010;atividade;9080;Artes e espetáculos;17,0;0,6
+2010;demanda_final;exportacao;Exportação;1342,0;0,0
+2010;demanda_final;familias;Consumo das famílias;38001,0;0,02635093319435849
+2010;demanda_final;fbcf;Investimento (FBCF);10909,0;0,034208819714656294
+2010;demanda_final;estoque;Variação de estoque;1296,0;
+2011;atividade;2992;Peças para veículos;665,0;0,22675736961451248
+2011;atividade;3180;Móveis e indústrias diversas;2464,0;0,5125827814569537
+2011;atividade;4180;Construção;1,0;0,0
+2011;atividade;4500;Comércio de veículos;15,0;0,5280898876404494
+2011;atividade;4680;Comércio atacadista e varejista;94,0;0,5280898876404494
+2011;atividade;5280;Armazenagem e correio;40,0;0,5161290322580645
+2011;atividade;8400;Administração pública;143,0;0,12048192771084337
+2011;atividade;8591;Educação pública;99,0;0,42857142857142855
+2011;atividade;8691;Saúde pública;36,0;0,5
+2011;atividade;8692;Saúde privada;25,0;0,3125
+2011;atividade;9080;Artes e espetáculos;11,0;0,6
+2011;demanda_final;exportacao;Exportação;1230,0;0,0
+2011;demanda_final;familias;Consumo das famílias;43615,0;0,02635093319435849
+2011;demanda_final;fbcf;Investimento (FBCF);12148,0;0,034208819714656294
+2011;demanda_final;estoque;Variação de estoque;1010,0;
+2012;atividade;2992;Peças para veículos;643,0;0,22675736961451248
+2012;atividade;3180;Móveis e indústrias diversas;2829,0;0,5125827814569537
+2012;atividade;4180;Construção;1,0;0,0
+2012;atividade;4500;Comércio de veículos;15,0;0,5280898876404494
+2012;atividade;4680;Comércio atacadista e varejista;104,0;0,5280898876404494
+2012;atividade;5280;Armazenagem e correio;42,0;0,5161290322580645
+2012;atividade;8400;Administração pública;146,0;0,12048192771084337
+2012;atividade;8591;Educação pública;104,0;0,42857142857142855
+2012;atividade;8691;Saúde pública;42,0;0,5
+2012;atividade;8692;Saúde privada;24,0;0,3125
+2012;atividade;9080;Artes e espetáculos;13,0;0,6
+2012;demanda_final;exportacao;Exportação;1397,0;0,0
+2012;demanda_final;familias;Consumo das famílias;48514,0;0,02635093319435849
+2012;demanda_final;fbcf;Investimento (FBCF);13061,0;0,034208819714656294
+2012;demanda_final;estoque;Variação de estoque;3365,0;
+2013;atividade;2992;Peças para veículos;696,0;0,22675736961451248
+2013;atividade;3180;Móveis e indústrias diversas;2998,0;0,5125827814569537
+2013;atividade;4180;Construção;1,0;0,0
+2013;atividade;4500;Comércio de veículos;15,0;0,5280898876404494
+2013;atividade;4680;Comércio atacadista e varejista;124,0;0,5280898876404494
+2013;atividade;5280;Armazenagem e correio;46,0;0,5161290322580645
+2013;atividade;8400;Administração pública;136,0;0,12048192771084337
+2013;atividade;8591;Educação pública;112,0;0,42857142857142855
+2013;atividade;8691;Saúde pública;49,0;0,5
+2013;atividade;8692;Saúde privada;25,0;0,3125
+2013;atividade;9080;Artes e espetáculos;16,0;0,6
+2013;demanda_final;exportacao;Exportação;1489,0;0,0
+2013;demanda_final;familias;Consumo das famílias;54373,0;0,02635093319435849
+2013;demanda_final;fbcf;Investimento (FBCF);14583,0;0,034208819714656294
+2013;demanda_final;estoque;Variação de estoque;2417,0;
+2014;atividade;2992;Peças para veículos;619,0;0,22675736961451248
+2014;atividade;3180;Móveis e indústrias diversas;3118,0;0,5125827814569537
+2014;atividade;4180;Construção;1,0;0,0
+2014;atividade;4500;Comércio de veículos;15,0;0,5280898876404494
+2014;atividade;4680;Comércio atacadista e varejista;133,0;0,5280898876404494
+2014;atividade;5280;Armazenagem e correio;50,0;0,5161290322580645
+2014;atividade;8400;Administração pública;160,0;0,12048192771084337
+2014;atividade;8591;Educação pública;117,0;0,42857142857142855
+2014;atividade;8691;Saúde pública;50,0;0,5
+2014;atividade;8692;Saúde privada;30,0;0,3125
+2014;atividade;9080;Artes e espetáculos;16,0;0,6
+2014;demanda_final;exportacao;Exportação;1598,0;0,0
+2014;demanda_final;familias;Consumo das famílias;60275,0;0,02635093319435849
+2014;demanda_final;fbcf;Investimento (FBCF);15150,0;0,034208819714656294
+2014;demanda_final;estoque;Variação de estoque;1323,0;
+2015;atividade;2992;Peças para veículos;554,0;0,22675736961451248
+2015;atividade;3180;Móveis e indústrias diversas;3022,0;0,5125827814569537
+2015;atividade;4180;Construção;1,0;0,0
+2015;atividade;4500;Comércio de veículos;14,0;0,5280898876404494
+2015;atividade;4680;Comércio atacadista e varejista;146,0;0,5280898876404494
+2015;atividade;5280;Armazenagem e correio;52,0;0,5161290322580645
+2015;atividade;8400;Administração pública;133,0;0,12048192771084337
+2015;atividade;8591;Educação pública;119,0;0,42857142857142855
+2015;atividade;8691;Saúde pública;54,0;0,5
+2015;atividade;8692;Saúde privada;35,0;0,3125
+2015;atividade;9080;Artes e espetáculos;10,0;0,6
+2015;demanda_final;exportacao;Exportação;1975,0;0,0
+2015;demanda_final;familias;Consumo das famílias;62695,0;0,02635093319435849
+2015;demanda_final;fbcf;Investimento (FBCF);13500,0;0,034208819714656294
+2015;demanda_final;estoque;Variação de estoque;-1400,0;
+2016;atividade;2992;Peças para veículos;587,0;0,22675736961451248
+2016;atividade;3180;Móveis e indústrias diversas;2924,0;0,5125827814569537
+2016;atividade;4180;Construção;1,0;0,0
+2016;atividade;4500;Comércio de veículos;15,0;0,5280898876404494
+2016;atividade;4680;Comércio atacadista e varejista;133,0;0,5280898876404494
+2016;atividade;5280;Armazenagem e correio;53,0;0,5161290322580645
+2016;atividade;8400;Administração pública;165,0;0,12048192771084337
+2016;atividade;8591;Educação pública;120,0;0,42857142857142855
+2016;atividade;8691;Saúde pública;72,0;0,5
+2016;atividade;8692;Saúde privada;40,0;0,3125
+2016;atividade;9080;Artes e espetáculos;9,0;0,6
+2016;demanda_final;exportacao;Exportação;2046,0;0,0
+2016;demanda_final;familias;Consumo das famílias;57574,0;0,02635093319435849
+2016;demanda_final;fbcf;Investimento (FBCF);12639,0;0,034208819714656294
+2016;demanda_final;estoque;Variação de estoque;-1384,0;
+2017;atividade;2992;Peças para veículos;683,0;0,22675736961451248
+2017;atividade;3000;Outros equipamentos de transporte;9,0;
+2017;atividade;3180;Móveis e indústrias diversas;3122,0;0,5125827814569537
+2017;atividade;4180;Construção;1,0;0,0
+2017;atividade;4500;Comércio de veículos;14,0;0,5280898876404494
+2017;atividade;4680;Comércio atacadista e varejista;130,0;0,5280898876404494
+2017;atividade;5280;Armazenagem e correio;53,0;0,5161290322580645
+2017;atividade;8400;Administração pública;151,0;0,12048192771084337
+2017;atividade;8591;Educação pública;125,0;0,42857142857142855
+2017;atividade;8691;Saúde pública;74,0;0,5
+2017;atividade;8692;Saúde privada;40,0;0,3125
+2017;atividade;9080;Artes e espetáculos;8,0;0,6
+2017;demanda_final;exportacao;Exportação;2015,0;0,0
+2017;demanda_final;familias;Consumo das famílias;61795,0;0,02635093319435849
+2017;demanda_final;fbcf;Investimento (FBCF);13910,0;0,034208819714656294
+2017;demanda_final;estoque;Variação de estoque;-405,0;
+2018;atividade;2992;Peças para veículos;782,0;0,22675736961451248
+2018;atividade;3000;Outros equipamentos de transporte;10,0;
+2018;atividade;3180;Móveis e indústrias diversas;3196,0;0,5125827814569537
+2018;atividade;4180;Construção;1,0;0,0
+2018;atividade;4500;Comércio de veículos;15,0;0,5280898876404494
+2018;atividade;4680;Comércio atacadista e varejista;162,0;0,5280898876404494
+2018;atividade;5280;Armazenagem e correio;64,0;0,5161290322580645
+2018;atividade;8400;Administração pública;194,0;0,12048192771084337
+2018;atividade;8591;Educação pública;129,0;0,42857142857142855
+2018;atividade;8691;Saúde pública;76,0;0,5
+2018;atividade;8692;Saúde privada;45,0;0,3125
+2018;atividade;9080;Artes e espetáculos;10,0;0,6
+2018;demanda_final;exportacao;Exportação;2576,0;0,0
+2018;demanda_final;familias;Consumo das famílias;65127,0;0,02635093319435849
+2018;demanda_final;fbcf;Investimento (FBCF);14773,0;0,034208819714656294
+2018;demanda_final;estoque;Variação de estoque;-536,0;
+2019;atividade;2992;Peças para veículos;825,0;0,22675736961451248
+2019;atividade;3000;Outros equipamentos de transporte;5,0;
+2019;atividade;3180;Móveis e indústrias diversas;3444,0;0,5125827814569537
+2019;atividade;4180;Construção;1,0;0,0
+2019;atividade;4500;Comércio de veículos;16,0;0,5280898876404494
+2019;atividade;4680;Comércio atacadista e varejista;171,0;0,5280898876404494
+2019;atividade;5280;Armazenagem e correio;65,0;0,5161290322580645
+2019;atividade;8400;Administração pública;192,0;0,12048192771084337
+2019;atividade;8591;Educação pública;142,0;0,42857142857142855
+2019;atividade;8691;Saúde pública;109,0;0,5
+2019;atividade;8692;Saúde privada;47,0;0,3125
+2019;atividade;9080;Artes e espetáculos;12,0;0,6
+2019;demanda_final;exportacao;Exportação;2758,0;0,0
+2019;demanda_final;familias;Consumo das famílias;70961,0;0,02635093319435849
+2019;demanda_final;fbcf;Investimento (FBCF);15281,0;0,034208819714656294
+2019;demanda_final;estoque;Variação de estoque;-1625,0;
+2020;atividade;2992;Peças para veículos;698,0;0,22675736961451248
+2020;atividade;3000;Outros equipamentos de transporte;6,0;
+2020;atividade;3180;Móveis e indústrias diversas;3514,0;0,5125827814569537
+2020;atividade;4180;Construção;1,0;0,0
+2020;atividade;4500;Comércio de veículos;14,0;0,5280898876404494
+2020;atividade;4680;Comércio atacadista e varejista;175,0;0,5280898876404494
+2020;atividade;5280;Armazenagem e correio;68,0;0,5161290322580645
+2020;atividade;8400;Administração pública;200,0;0,12048192771084337
+2020;atividade;8591;Educação pública;151,0;0,42857142857142855
+2020;atividade;8691;Saúde pública;142,0;0,5
+2020;atividade;8692;Saúde privada;36,0;0,3125
+2020;atividade;9080;Artes e espetáculos;15,0;0,6
+2020;demanda_final;exportacao;Exportação;3532,0;0,0
+2020;demanda_final;familias;Consumo das famílias;73111,0;0,02635093319435849
+2020;demanda_final;fbcf;Investimento (FBCF);15684,0;0,034208819714656294
+2020;demanda_final;estoque;Variação de estoque;-1124,0;
+2021;atividade;2992;Peças para veículos;1015,0;0,22675736961451248
+2021;atividade;3000;Outros equipamentos de transporte;6,0;
+2021;atividade;3180;Móveis e indústrias diversas;4700,0;0,5125827814569537
+2021;atividade;4180;Construção;1,0;0,0
+2021;atividade;4500;Comércio de veículos;20,0;0,5280898876404494
+2021;atividade;4680;Comércio atacadista e varejista;251,0;0,5280898876404494
+2021;atividade;5280;Armazenagem e correio;103,0;0,5161290322580645
+2021;atividade;8400;Administração pública;252,0;0,12048192771084337
+2021;atividade;8591;Educação pública;167,0;0,42857142857142855
+2021;atividade;8691;Saúde pública;153,0;0,5
+2021;atividade;8692;Saúde privada;48,0;0,3125
+2021;atividade;9080;Artes e espetáculos;17,0;0,6
+2021;demanda_final;exportacao;Exportação;5555,0;0,0
+2021;demanda_final;familias;Consumo das famílias;83676,0;0,02635093319435849
+2021;demanda_final;fbcf;Investimento (FBCF);18581,0;0,034208819714656294
+2021;demanda_final;estoque;Variação de estoque;2500,0;
